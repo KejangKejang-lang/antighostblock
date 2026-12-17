@@ -1,0 +1,17 @@
+lag:
+  # di bawah angka ini (TPS perkiraan per pemain) dianggap lag
+  threshold-tps: 15
+  # false = perlindungan selalu aktif walau tidak lag
+  only-when-lag: true
+blocks:
+  enabled: true
+  # tidak ada ayunan tangan selama ini (tick) = pemain berhenti menambang
+  idle-ticks: 15
+  resend-interval-ticks: 20
+  max-resends: 6
+items:
+  enabled: true
+  resync-interval-ticks: 20
+  max-resyncs: 5
+  # pemain dalam jarak ini (blok) dari item ikut disinkronkan
+  radius: 24

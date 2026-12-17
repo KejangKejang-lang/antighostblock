@@ -1,0 +1,5 @@
+name: AntiGhostBlock
+version: '${version}'
+main: me.antighostblock.AntiGhostBlock
+api-version: '1.21'
+folia-supported: true
